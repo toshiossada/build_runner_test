@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      dataclass_generator|data_class:
+        enabled: true
+        generate_for:
+          - lib/**/**_model.dart
