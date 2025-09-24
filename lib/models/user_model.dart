@@ -2,7 +2,7 @@ import 'package:dataclass_generator/dataclass_generator.dart';
 
 part 'user_model.dataclass.dart';
 
-@DataClass()
+@DataClass(generateCopyWith: true)
 class UserModel {
   final String login;
   final String? age;

@@ -3,6 +3,4 @@ builders:
     import: 'package:dataclass_generator/generators/data_class_generator.dart'
     builder_factories: ['dataClassGenerator']
     build_extensions: { '.dart': ['.dataclass.dart'] }
-    auto_apply: dependents
-    # build_to: source
     build_to: source
